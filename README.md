@@ -80,16 +80,6 @@ Transferencias:
 - Java 21
 - HTML, CSS e JavaScript
 
-## Status e próximas etapas
-
-- [x] Algoritmo em C
-- [x] Algoritmo em Java
-- [x] Interface web com o algoritmo em JavaScript
-- [ ] Executar o código em C no navegador via WebAssembly
-- [ ] API REST em Java para a interface consumir
-- [ ] Comparação de tempo de execução entre C, Java e JavaScript na interface
-- [ ] Publicação online
-
 ## Autor
 
 Rayssa — [GitHub](https://github.com/RayssaViana)
