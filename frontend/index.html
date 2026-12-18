@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Racha da Viagem</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="topo">
+      <h1>Racha da Viagem</h1>
+      <p>Lance os gastos da viagem e descubra quem paga quem.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Amigos da viagem</h2>
+      <div class="linha">
+        <input id="nome-amigo" type="text" placeholder="Nome do amigo" maxlength="30" aria-label="Nome do amigo">
+        <button id="btn-add-amigo">Adicionar amigo</button>
+      </div>
+      <ul id="lista-amigos" class="amigos"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Lançar gasto</h2>
+      <div class="grade">
+        <label>Descrição
+          <input id="descricao" type="text" placeholder="Ex.: Pizza" maxlength="40">
+        </label>
+        <label>Valor (R$)
+          <input id="valor" type="number" min="0" step="0.01" placeholder="0.00">
+        </label>
+        <label>Quem pagou
+          <select id="pagador"></select>
+        </label>
+        <label>Categoria
+          <select id="categoria"></select>
+        </label>
+      </div>
+      <fieldset>
+        <legend>Dividir entre</legend>
+        <div id="participantes"></div>
+      </fieldset>
+      <div class="linha">
+        <button id="btn-add-gasto">Adicionar gasto</button>
+        <button id="btn-exemplo" class="secundario">Carregar exemplo</button>
+      </div>
+      <h3>Gastos lançados</h3>
+      <ul id="lista-gastos"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Acerto de contas</h2>
+      <button id="btn-calcular">Calcular acerto</button>
+      <div id="resultado" hidden>
+        <h3>Quem paga quem</h3>
+        <ul id="transferencias" class="destaque"></ul>
+        <h3>Saldo de cada pessoa</h3>
+        <ul id="saldos"></ul>
+        <h3>Total por categoria</h3>
+        <ul id="categorias"></ul>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+backend-java/out/
+core-c/*.exe
+*.class
+*.o
