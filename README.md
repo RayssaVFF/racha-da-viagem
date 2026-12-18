@@ -4,7 +4,8 @@ Aplicação para dividir os gastos de uma viagem entre amigos. Você lança quem
 
 O projeto implementa o mesmo algoritmo de acerto de contas em **C**, **Java** e **JavaScript**, com resultados idênticos, e tem uma interface web para usar no navegador.
 
-![Tela do Racha da Viagem](docs/tela.png)
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/936e162c-89ae-4a8d-a15c-803697ce0fb5" />
+
 
 ## Funcionalidades
 
